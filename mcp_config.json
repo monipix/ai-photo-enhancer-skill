@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "serverUrl": "https://photo-enhancer.plugins.monipix.com/mcp"
+    }
+  }
+}
