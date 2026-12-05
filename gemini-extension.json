@@ -1,0 +1,12 @@
+{
+  "name": "monipix-photo-enhancer",
+  "version": "1.0.0",
+  "description": "One-click AI photo enhancement: denoise, deblur, sharpen faces, balance lighting and color, and boost clarity up to 4x with Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://photo-enhancer.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}

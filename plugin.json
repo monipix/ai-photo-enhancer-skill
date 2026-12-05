@@ -1,0 +1,18 @@
+{
+  "name": "monipix-photo-enhancer",
+  "displayName": "Monipix Photo Enhancer",
+  "version": "1.0.0",
+  "description": "One-click AI photo enhancement: denoise, deblur, sharpen faces, balance lighting and color, and boost clarity up to 4x with Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/tools/photo-enhancer",
+  "repository": "https://github.com/monipix/ai-photo-enhancer-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Enhance this blurry low-light photo with denoise, deblur, and balanced lighting at 2x clarity",
+    "Restore this faded portrait with natural face clarity and color balance using old_photo_restore",
+    "Open Monipix Photo Enhancer Studio to see enhancement presets, live credits, and recent results"
+  ]
+}
